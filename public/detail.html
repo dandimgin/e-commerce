@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Detail Produk - DroidMart</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+</head>
+
+<body class="bg-gray-100 p-6">
+    <div class="max-w-4xl mx-auto bg-white shadow-md rounded-lg overflow-hidden p-6">
+        <button onclick="window.history.back()" class="mb-4 text-blue-600 hover:underline text-sm">&larr; Kembali</button>
+        <div class="grid md:grid-cols-2 gap-6">
+            <img id="gambar" class="w-full object-contain h-64 bg-gray-100 rounded" alt="Gambar Produk" />
+            <div>
+                <h2 id="judul" class="text-2xl font-bold mb-2"></h2>
+                <p id="kategori" class="text-sm bg-gray-200 inline-block px-2 py-1 rounded text-gray-600 mb-4"></p>
+                <p id="deskripsi" class="text-gray-700 mb-4"></p>
+                <p id="harga" class="text-xl text-green-600 font-bold"></p>
+                <button id="btnAddDetail" class="mt-4 w-full bg-green-600 text-white py-2 rounded hover:bg-green-700">Add to Cart</button>
+                <button id="btnBuyNow" class="mt-2 w-full bg-blue-600 text-white py-2 rounded hover:bg-blue-700">Buy Now</button>
+            </div>
+        </div>
+    </div>
+    <script src="/src/script-cart.js"></script>
+    <script src="/src/script-detail.js"></script>
+
+
+
+</body>
+
+</html>
